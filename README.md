@@ -31,6 +31,6 @@ I'm an independent cybersecurity researcher focused on offensive and defensive s
 - [Controlled-Authentication-Failure-Simulation-Telemetry-Investigation](https://github.com/redeemer743/Controlled-Authentication-Failure-Simulation-Telemetry-Investigation) - Controlled-Authentication-Failure Report
 
  ### 📂 Digital Forensics Projects
-- [Digital Forensic Acquisition and Integrity Verification](#) - Forensic Report
+- [Digital Forensic Acquisition and Integrity Verification](http://github.com/redeemer743/Digital-Forensic-Acquisition-and-Integrity-Verification) - Forensic Report
 ---
 📫 **Connect with me:** [[LinkedIn Link](https://www.linkedin.com/in/redeemer-kekeli-yao-axame-a8920325b/)]
